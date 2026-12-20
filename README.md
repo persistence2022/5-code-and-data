@@ -72,6 +72,8 @@ The [external specimen data](data/external/README_sources.md) are by Manuela Cab
 
 ## Sensitivity and reference calculations
 
+* [Threshold decisions and stress transfer](extensions/decision_evidence/README.md) separates zero and nonzero thresholds, relates hub forces to signed stress increments and reports row-specific probability bounds.
+
 * [Independent counting and sensitivity calculations](extensions/input_sensitivity/README.md) reproduce the comparisons of input choices, conditional probabilities, paired outcomes and local asymptotic behaviour in Section S9.
 * [Nodal stress bounds](extensions/ordinate_bounds/README.md) give a sufficient radius for preserving the damage ranking and perturbed curves that reach or cross a tie for each of the 30 pairs in Section 7.8.
 * [Comparison with the earlier study](extensions/legacy_comparison/README.md) distinguishes the published lifetime ratios from scenarios recomputed here. The historical algorithms and the original finite-element solvers are outside the scope of this archive.

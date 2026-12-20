@@ -1,0 +1,6 @@
+threshold_pct,comparisons,direct,separate,gain,gain_pp,distinct_keys,keys_with_gain,direct_any,direct_all,separate_any,separate_all
+-0.5,182,142,108,34,18.6813186813,30,20,29,17,26,7
+0,182,126,126,0,0,30,0,29,3,29,3
+0.5,182,116,87,29,15.9340659341,30,15,27,1,26,0
+nonzero,364,258,195,63,17.3076923077,60,35,56,18,52,7
+all,546,384,321,63,11.5384615385,90,35,85,21,81,10

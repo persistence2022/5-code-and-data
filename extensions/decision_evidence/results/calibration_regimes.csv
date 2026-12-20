@@ -1,0 +1,3 @@
+radius_pct,below_first_tie,above_first_tie,max_slope_deviation_above
+0.05,10,20,0.00529750541929
+0.1,0,30,0.011246233559

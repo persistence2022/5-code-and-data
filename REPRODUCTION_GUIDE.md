@@ -256,6 +256,10 @@ Run these checks in a working copy from the package root. Use Python 3.12 with t
 
 These checks are separate from the computational timings in the article. They use the supplied histories and stress tables. They do not regenerate the upstream aeroelastic or finite-element simulations.
 
+## Threshold decisions, stress transfer and probability bounds
+
+From the repository root, run `python -B extensions/decision_evidence/summarize.py --output decision_evidence_results`. The [calculation notes](extensions/decision_evidence/README.md) describe the inputs, outputs and units.
+
 ## Stress scales and nodal errors
 
 For Section 7.8 and Table 6 run `python -B extensions/ordinate_bounds/joint_radius.py --out results/joint_new` from the repository root with NumPy. The [calculation notes](extensions/ordinate_bounds/README.md) specify the two searches, rounding and field definitions for all 30 preload pairs at five amplitudes.

@@ -2,11 +2,11 @@
   "figure_id": "Fig01_workflow",
   "source_kind": "PowerPoint",
   "native_file": "Fig01_workflow.pptx",
-  "native_sha256": "207038bb3b0da1d59fa4d07111c381c130aeb8ec65812b9b986cf5e50f39c28b",
+  "native_sha256": "70a22a73d24bd2ae0acd100717175cde5af4b58583eb079ee12c2cb9d7a05fbe",
   "pdf_file": "Fig01_workflow.pdf",
-  "pdf_sha256": "67da8a1257b7f2f5eea84edfe4e53a435c7306104c79f4a7c5d23bacbe277eba",
+  "pdf_sha256": "193cdd2292bd1d861b5644233234d7a04ddbb907ff98ec996bc0f9dd2d8fcb02",
   "emf_file": "Fig01_workflow.emf",
-  "emf_sha256": "a0f68eba92bf3784fdc34129dbe54e9dd75e1ebe1476865a75dceddd10338d48",
+  "emf_sha256": "ab86e226bafeba3e53dfb4ccbe710b4d8ad58b3311bbf7abc345292ca10cc440",
   "svg_file": "Fig01_workflow.svg",
-  "svg_sha256": "adc4b49146128fca14c5588a8d2b0474cca398f2108fc0188d1d3e0c766c5005"
+  "svg_sha256": "229cdc29e1ad852e69b22265f8f4047b736dc261b8767af4a31928f1722c0f8d"
 }

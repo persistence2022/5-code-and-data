@@ -1,6 +1,6 @@
 node,panel,label
 1,a,Shared loading and preload-dependent response
-2,a,Lattice tower and space KK joint
+2,a,Lattice tower and space KK joint with signed force and moment coordinates
 3,a,Weighted rainflow cycles from 342 bending-moment histories
 4,a,Oriented TC1-18 stresses for half and nominal preload
 5,b,Groups and paired contrasts
