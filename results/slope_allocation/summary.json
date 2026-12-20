@@ -1,0 +1,10 @@
+{
+  "comparisons": 12,
+  "interval_rows": 360,
+  "max_reconstruction_error": 2.2981212129847086e-16,
+  "max_secant_error": 1.562530113431026e-16,
+  "max_offset_error": 1.7237925045049323e-15,
+  "runtime": "24.2.0.2712019 (R2024b)",
+  "scope": "Exact allocation of the damage difference to moment intervals under fixed piecewise-linear responses and a range-based fatigue law.",
+  "all_passed": true
+}

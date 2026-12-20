@@ -1,0 +1,10 @@
+{
+  "mode": "formal",
+  "queries": 182,
+  "valid_all": true,
+  "maximum_containment_normalized_violation": 0,
+  "mass_only_sharp_bounds": true,
+  "machine_certified": false,
+  "new_independent_physical_validation": false,
+  "all_root_warning_boxes": 3839
+}

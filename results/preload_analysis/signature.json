@@ -1,0 +1,115 @@
+{
+  "sha256": "5ef9d53c804e12279017481c01dc3c6b62d11685aba6d9be78b60252457ae079",
+  "dependencies": [
+    {
+      "path": "config/study.json",
+      "sha256": "71d04e362ebaa54aeb249828365cacdc97ec9fafd9d9f97a9103c9b4d159a1c2",
+      "bytes": 734
+    },
+    {
+      "path": "config/protocol.json",
+      "sha256": "7be32ee8cb007dbaaa3701fce08c6ace6299a66fa1ef6b0e56dfc7aa4ff1efd3",
+      "bytes": 3748
+    },
+    {
+      "path": "data/original_cycles.bin",
+      "sha256": "67df13719a232ec341858fc64f449781e5486f1de84737d4e1d0fbfbae0290a5",
+      "bytes": 4.344216E+6
+    },
+    {
+      "path": "data/original_cycles_shape.json",
+      "sha256": "daac2ea0e64fca4f13794a25f881a4c66f3ceacad92092cfb50a65088f95c75a",
+      "bytes": 20
+    },
+    {
+      "path": "data/original_geometry.bin",
+      "sha256": "297b0be64155c1693763b59e3ec7f31021d91ba6d2c3f4fb8203a6a196a7fb77",
+      "bytes": 838936
+    },
+    {
+      "path": "data/original_geometry_shape.json",
+      "sha256": "ecd2a5bb287b7bb072a80cecd16d444419f33f6ea282421add2a1080f583cd62",
+      "bytes": 19
+    },
+    {
+      "path": "data/source_metadata.json",
+      "sha256": "74304b7b7333b6b6126c1bfafd4e212456cc3a855923209ecbc5ed611afbd70b",
+      "bytes": 164499
+    },
+    {
+      "path": "data/known_coefficients_rule.mat",
+      "sha256": "39616f414ceae4190b33fd7e87b5685bddad913619cdf55640ad7ca1f23763f4",
+      "bytes": 256680
+    },
+    {
+      "path": "code/run_study.m",
+      "sha256": "7147d5317e2ed374c8ebaa48cfa6865b5ce9a24709bcce39394b92381512717d",
+      "bytes": 8531
+    },
+    {
+      "path": "code/interval_bounds.m",
+      "sha256": "798fc50898a50656dfc2438f094950ec923224518a7b1852c5df0e2aaec641f2",
+      "bytes": 3182
+    },
+    {
+      "path": "code/build_archive.m",
+      "sha256": "2ea06f3b7deddc05d6aeb987e6e988c72ee33ef08cee67a11062d847983475e8",
+      "bytes": 2708
+    },
+    {
+      "path": "code/damage_values.m",
+      "sha256": "01dd9647b5c39f14033b398c3b76e15b7bd57ea87bc55b6abf9a80f13ac557ae",
+      "bytes": 292
+    },
+    {
+      "path": "code/response_range.m",
+      "sha256": "1a6583f227c556c47b87f0954bd920e93f09c1a12b62f1088f6793a0500d1d97",
+      "bytes": 800
+    },
+    {
+      "path": "code/fatigue_phi.m",
+      "sha256": "85172645c6eef4bf786134bf7ddcae9eddc4d6671364174138f903b8621e8ee4",
+      "bytes": 140
+    },
+    {
+      "path": "code/load_study_inputs.m",
+      "sha256": "06ff6267b4cf24375099ac14c850145157edeec8477f8f961076bfc9db75d98c",
+      "bytes": 956
+    },
+    {
+      "path": "code/sharp_box_bounds.m",
+      "sha256": "f801dae294c12df853592839db9956226436c9bf418bd6cec434f2f813761383",
+      "bytes": 12678
+    },
+    {
+      "path": "code/test_weighted_kernel.m",
+      "sha256": "7ac7d302dcfb48d2399238fec746512faf78585c4c27064c34a40580213d7e45",
+      "bytes": 1356
+    },
+    {
+      "path": "code/study_signature.m",
+      "sha256": "8176227ca43056b2030fafee05b8cf20eb78105f0581136864051cea2deacaa3",
+      "bytes": 1291
+    },
+    {
+      "path": "code/write_json.m",
+      "sha256": "45181a009c9236ec8ef1b340acd32816c1b042cb748126ee2ee71cbf49ef1037",
+      "bytes": 179
+    },
+    {
+      "path": "code/validate_study_config.m",
+      "sha256": "202ef529d25f0f3d52b9c8ec47ab41a2f9169a100fe0a384a2e89f5044a7cd70",
+      "bytes": 491
+    },
+    {
+      "path": "code/run_all.m",
+      "sha256": "443c10d1750bd82d6b8232200259e1cf51ca991d5e4c1e47d8ce285da8d0903a",
+      "bytes": 794
+    },
+    {
+      "path": "scripts/launch_matlab.py",
+      "sha256": "c33e99346490a9abb9faa4c23c6e4c6c9f16fcfa1b10b05f72c90dcdf6607611",
+      "bytes": 1778
+    }
+  ]
+}

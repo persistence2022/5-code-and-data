@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "cases": 120,
+  "failed": 0,
+  "maximum_normalized_difference": 8.76079784186968e-16,
+  "criterion": 1e-10,
+  "input_sha256": "564215b2a183f92a9b77840a5ebfa394baefe8284ab24d646db72cff56605be6",
+  "code_sha256": "dacf9555b23dfd509a6c18237306de3dabfaab6a225ddf08784605aa23a25362",
+  "scope": "Full-degree polynomial extrema on the supplied support cases"
+}

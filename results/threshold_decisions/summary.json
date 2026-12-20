@@ -1,0 +1,12 @@
+{
+  "rows": 4368,
+  "case_threshold_pairs": 546,
+  "wrong_sign_count": 0,
+  "max_containment_violation": 0,
+  "max_local_violation": 2.9010308322079664e-15,
+  "max_nesting_violation": 0,
+  "all_positive_denominator": true,
+  "runtime": "24.2.0.2712019 (R2024b)",
+  "scope": "Direct and combined bounds for a linear threshold contrast on labelled supports under a common loading measure in double precision.",
+  "all_passed": true
+}
