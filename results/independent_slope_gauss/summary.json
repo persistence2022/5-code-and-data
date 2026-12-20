@@ -1,0 +1,19 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "source_states": 12,
+  "interval_contributions": 360,
+  "cycle_rows": 181009,
+  "tolerance": 1e-10,
+  "normalization": "Independent damage_A + damage_B",
+  "maximum_reconstruction_vs_pointwise_contrast": 7.926504365219902e-17,
+  "maximum_reconstruction_vs_difference_of_sums": 8.822001703235796e-17,
+  "maximum_interval_discrepancy": 1.6855124452227973e-18,
+  "maximum_individual_damage_discrepancy": 1.1711903619376695e-15,
+  "maximum_production_direct_contrast_discrepancy": 1.58416514577084e-16,
+  "passed": true,
+  "script_sha256": "49a23b121c5b65718564c9b87cf488a0dd9353bef55adfbcd6d9bb1d1de34c3d",
+  "small_example_cases": 6,
+  "small_example_maximum_relative_secant_error": 3.982657747218876e-16
+}

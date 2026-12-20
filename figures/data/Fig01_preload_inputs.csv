@@ -1,0 +1,13 @@
+response,hotspot,preload_beta,source_load_unit,query_load_unit,load_multiplier,mapping_assumption
+PRELOAD::TC1-18-100,TC1-18,1,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC1-18-90,TC1-18,0.9,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC1-18-80,TC1-18,0.8,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC1-18-70,TC1-18,0.7,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC1-18-60,TC1-18,0.6,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC1-18-50,TC1-18,0.5,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC2-18-100,TC2-18,1,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC2-18-90,TC2-18,0.9,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC2-18-80,TC2-18,0.8,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC2-18-70,TC2-18,0.7,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC2-18-60,TC2-18,0.6,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height
+PRELOAD::TC2-18-50,TC2-18,0.5,kN,kNm,168.3,Equivalent My at structural elevation 11.7 m under hub thrust; assumes 180 m hub height

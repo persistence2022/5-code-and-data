@@ -1,0 +1,13 @@
+{
+  "queries": 24,
+  "source_specimens": 24,
+  "parameter_groups": 12,
+  "maximum_containment_violation": 0,
+  "maximum_witness_violation": 1.739488371510935e-15,
+  "wrong_sign_count": 0,
+  "max_knot_change_normalized": 0.09060238396028146,
+  "max_measure_change_normalized": 0.009700731810609558,
+  "physical_fatigue_validation": false,
+  "machine_certified": false,
+  "all_passed": true
+}

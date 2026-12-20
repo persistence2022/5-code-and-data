@@ -1,0 +1,17 @@
+{
+  "mode": "warnings",
+  "caseCount": 14,
+  "converged": 14,
+  "notConverged": 0,
+  "maxBracketViolationNormalized": 2.318323290065117e-16,
+  "allBracketsContainProductionWithinAllowance": true,
+  "maxWitnessReconstructionErrorNormalized": 5.843783445597641e-16,
+  "allWitnessesFeasible": true,
+  "maxAnalyticIncumbentErrorNormalized": null,
+  "maxProductionIncumbentErrorNormalized": 7.087543484072146e-11,
+  "allConvergedMatchTarget": true,
+  "independentTotalSeconds": 0.04624,
+  "productionTotalSeconds": 0.07565490000000001,
+  "machineCertified": false,
+  "qualification": "Degree-five Bernstein subdivision with a fixed roundoff allowance in double precision."
+}

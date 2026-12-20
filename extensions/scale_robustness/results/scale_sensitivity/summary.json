@@ -1,0 +1,10 @@
+{
+  "pairs": 30,
+  "grid_rows": 240,
+  "analytic_fixture_error": 0,
+  "maximum_epsilon_bracket_width": 9.3132257548284025E-11,
+  "minimum_margin_pct": 0.00085248611867427826,
+  "maximum_margin_pct": 0.096698552370071411,
+  "complete": true,
+  "scope": "Deterministic scale perturbations on the full weighted load record at two welds."
+}

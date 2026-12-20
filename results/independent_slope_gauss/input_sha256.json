@@ -1,0 +1,7 @@
+{
+  "data/source_metadata.json": "74304b7b7333b6b6126c1bfafd4e212456cc3a855923209ecbc5ed611afbd70b",
+  "data/original_cycles_shape.json": "daac2ea0e64fca4f13794a25f881a4c66f3ceacad92092cfb50a65088f95c75a",
+  "data/original_cycles.bin": "67df13719a232ec341858fc64f449781e5486f1de84737d4e1d0fbfbae0290a5",
+  "results/slope_allocation/mechanism_summary.csv": "4299ece589f30be8725d3a34f6a24759ae71d2d7878a3f9e012bff1b66994518",
+  "results/slope_allocation/interval_attribution.csv": "734c4cbd3026856f4c72b6258cce81dddc87f40b7082f80a849dead776784dda"
+}

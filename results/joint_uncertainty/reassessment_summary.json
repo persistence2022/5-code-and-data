@@ -1,0 +1,44 @@
+{
+  "future": {
+    "response_pairs": 20,
+    "new_response_pairs": 16,
+    "all_distinct_thresholds": 60,
+    "new_distinct_thresholds": 48,
+    "fixed_K2_wrong_signs_new": 0,
+    "new_K2_max_contrast_error_pp": 1.84310404182301,
+    "minimum_new_threshold_distance_pp": 1.6836552810605199,
+    "full_suite_timing_scope": "20 response pairs and 60 threshold tasks, seven resident repetitions with cyclic method order after warm-up.",
+    "direct_seconds": 0.4154765,
+    "fixed_K2_seconds": 0.0014776,
+    "rebuild_with_source_read_seconds": 0.5189784,
+    "rebuilt_query_seconds": 0.0007572
+  },
+  "sampling": "Deterministic task counts on related cases from one structural source. No binomial confidence interval or independent-sample hypothesis test.",
+  "threshold": {
+    "group": "all",
+    "value": "all",
+    "tasks": 546,
+    "direct_resolved": 384,
+    "separate_resolved": 321,
+    "gains": 63,
+    "losses": 0,
+    "physical_structure_sources": 1,
+    "distinct_hotspot_preload_pairs": 30,
+    "distinct_hotspot_pair_thresholds_without_archive_repeats": 90
+  },
+  "scale_margins": {
+    "pair_comparisons": 30,
+    "minimum_pct": 0.000852486118674278,
+    "maximum_pct": 0.0966985523700714,
+    "median_pct": 0.044282153248786954,
+    "below_0p01_pct": 2,
+    "below_0p05_pct": 20,
+    "below_0p1_pct": 30
+  },
+  "joint_crosscheck": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "passed": true,
+    "max_normalized_discrepancy": 3.8554146820326046e-16
+  }
+}

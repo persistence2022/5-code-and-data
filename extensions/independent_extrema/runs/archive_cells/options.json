@@ -1,0 +1,6 @@
+{
+  "tolerance": 1e-10,
+  "maxSplits": 40000,
+  "maxSeconds": 20,
+  "roundoffAllowance": 4.547473508864641e-13
+}

@@ -1,0 +1,17 @@
+{
+  "queries": 12,
+  "nontrivial_pairs": 10,
+  "identity_controls": 2,
+  "cycle_rows115": 181009,
+  "cycle_rows117": 180627,
+  "mass115": 688.2257666990912,
+  "mass117": 686.9538611311339,
+  "all_source_case_hashes_weights_and_curves_verified": true,
+  "gate115_passed": true,
+  "max_relative_115_vs_original_cache": 1.1055073278697906e-15,
+  "max_relative_117_vs_cached_height_control": 9.90531676096599e-16,
+  "sign_stable_all": true,
+  "max_paired_change_shift_percentage_points": 0.0006106953352277289,
+  "all_numerical_checks_passed": true,
+  "method": "Direct interpolation of twelve response curves, evaluation of both FAT90 branches and accurate summation for the two sets of rainflow cycles."
+}

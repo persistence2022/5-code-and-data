@@ -1,0 +1,6 @@
+{
+  "threshold_rows": 2184,
+  "wrong_sign_count": 0,
+  "max_violation": 0,
+  "scope": "Separate bounds on the paired difference and the reference damage. Cycle contributions use the full loading measure."
+}

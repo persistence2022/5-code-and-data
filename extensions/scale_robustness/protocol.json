@@ -1,0 +1,29 @@
+{
+  "objective": "Quantify the deterministic differential response-scale tolerance of the thirty pairwise signs, separately from floating-point accuracy and within-support information loss.",
+  "model": "Multiply the ranges at A and B independently by factors in [1-epsilon,1+epsilon]. Keep the weighted endpoints and range-based FAT90 law fixed. Monotonicity puts both contrast extrema at opposing corners.",
+  "comparisons": "Evaluate all 15 distinct preload pairs at each weld. A has lower preload than B.",
+  "epsilon_grid": [
+    0,
+    0.0001,
+    0.00025,
+    0.0005,
+    0.001,
+    0.0025,
+    0.005,
+    0.01
+  ],
+  "margin_search_max": 0.05,
+  "epsilon_bisection_width": 1e-10,
+  "verification_normalized_tolerance": 1e-10,
+  "criterion_basis": "The normalized tolerance applies to numerical verification. The bisection width specifies the precision of the reported scale bracket.",
+  "primary_outputs": [
+    "sign at zero perturbation",
+    "smallest bracket for epsilon at which zero enters the contrast interval",
+    "resolution counts over fixed epsilon grid",
+    "all pairwise lower/upper contrasts"
+  ],
+  "independent_verification": "MATLAB uses sorted positive cumulative power sums with the knee index determined for each scale; Python directly evaluates independently interpolated ranges and sums the piecewise law at grid and margin endpoints. Analytic one-power fixtures and epsilon-zero equivalence are checked before full evaluation.",
+  "interpretation": "Each margin is the smallest scale half-width admitting a tie under the prescribed independent variation.",
+  "scope": "Deterministic scale perturbations on the full weighted load record at two welds.",
+  "randomness": "Deterministic enumeration."
+}

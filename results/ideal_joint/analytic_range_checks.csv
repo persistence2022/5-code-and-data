@@ -1,0 +1,4 @@
+preload_kN,direct_damage,max_range_MPa,max_analytic_range_relative_error,analytic_range_passed,unseparated_cycle_count,separated_cycle_count,crossing_cycle_count
+60,2.55175510640231e-07,140,0,1,1176,3240,3840
+80,1.45717429150504e-07,120,0,1,2080,2080,4096
+100,6.85497211326625e-08,100,0,1,3240,1176,3840

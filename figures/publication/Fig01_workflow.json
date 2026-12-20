@@ -1,0 +1,12 @@
+{
+  "figure_id": "Fig01_workflow",
+  "source_kind": "PowerPoint",
+  "native_file": "Fig01_workflow.pptx",
+  "native_sha256": "207038bb3b0da1d59fa4d07111c381c130aeb8ec65812b9b986cf5e50f39c28b",
+  "pdf_file": "Fig01_workflow.pdf",
+  "pdf_sha256": "67da8a1257b7f2f5eea84edfe4e53a435c7306104c79f4a7c5d23bacbe277eba",
+  "emf_file": "Fig01_workflow.emf",
+  "emf_sha256": "a0f68eba92bf3784fdc34129dbe54e9dd75e1ebe1476865a75dceddd10338d48",
+  "svg_file": "Fig01_workflow.svg",
+  "svg_sha256": "adc4b49146128fca14c5588a8d2b0474cca398f2108fc0188d1d3e0c766c5005"
+}

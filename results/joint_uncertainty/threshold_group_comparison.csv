@@ -1,0 +1,14 @@
+group,value,tasks,direct_resolved,separate_resolved,gains,losses
+all,all,546,384,321,63,0
+archive,decision_128,90,64,51,13,0
+archive,decision_2048,90,85,80,5,0
+archive,decision_512,90,83,71,12,0
+archive,geometry_128,90,21,10,11,0
+archive,geometry_2048,90,79,69,10,0
+archive,geometry_512,90,46,34,12,0
+archive,original_14981,6,6,6,0,0
+hotspot,TC1-18,273,214,180,34,0
+hotspot,TC2-18,273,170,141,29,0
+threshold_pct,-0.5,182,142,108,34,0
+threshold_pct,0.0,182,126,126,0,0
+threshold_pct,0.5,182,116,87,29,0

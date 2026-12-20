@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "corner_computations": 48,
+  "flagged_cell_occurrences": 705,
+  "maximum_witness_violation": 3.5170485895804862e-15,
+  "maximum_flagged_full_degree_difference": 8.026548529039101e-13,
+  "criterion": 1e-10,
+  "scope": "Feasible 5-by-5 grids in all cells. The full-degree solver uses the same edge partition for all cells with root warnings in the reduced solver."
+}

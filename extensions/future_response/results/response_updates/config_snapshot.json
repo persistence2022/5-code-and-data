@@ -1,0 +1,86 @@
+{
+  "seed": 20261014,
+  "hotspots": [
+    "TC1-18",
+    "TC2-18"
+  ],
+  "reference_beta": 1.0,
+  "budgets": [
+    128,
+    512,
+    2048
+  ],
+  "builders": [
+    "geometry",
+    "decision"
+  ],
+  "training_preloads": [
+    0.6,
+    0.8,
+    1.0
+  ],
+  "thresholds_pct": [
+    -0.5,
+    0,
+    0.5
+  ],
+  "scenario_names": [
+    "identity",
+    "offset",
+    "shift_m10",
+    "shift_m05",
+    "shift_p05",
+    "shift_p10",
+    "stiffness_m20",
+    "stiffness_p20",
+    "combined_m",
+    "combined_p"
+  ],
+  "shift_delta": [
+    0,
+    0,
+    -0.1,
+    -0.05,
+    0.05,
+    0.1,
+    0,
+    0,
+    -0.05,
+    0.05
+  ],
+  "stiffness_kappa": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.8,
+    1.2,
+    0.8,
+    1.2
+  ],
+  "offset_fraction_of_stress_span": [
+    0,
+    0.25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "local_stiffness_interval": [
+    0.43,
+    0.57
+  ],
+  "nnls_tol_x": 1e-14,
+  "nnls_max_iter": 20000,
+  "maximum_greedy_selections": 600,
+  "fit_tolerance": 2.5e-11,
+  "aggregate_tolerance": 1e-10,
+  "timing_repeats": 7,
+  "arithmetic": "ordinary_double_not_machine_certificate"
+}

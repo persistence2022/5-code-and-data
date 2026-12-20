@@ -1,0 +1,17 @@
+{
+  "basis_columns": 33,
+  "greedy_selections": 40,
+  "nodes": 29,
+  "positive_weights": true,
+  "source_node_membership": true,
+  "mass_relative_residual": 8.659739592076221e-15,
+  "max_moment_relative_residual": 6.607531610848359e-16,
+  "preparation_seconds": 0.5098463,
+  "solve_seconds": 0.1513304,
+  "build_seconds_excluding_read": 0.6836913,
+  "payload_bytes": 696,
+  "requires_original_rows": true,
+  "scope": "Moment matching for the mass and the 32 specified response functions, including controls.",
+  "read_seconds": 0.0157754,
+  "end_to_end_seconds": 0.6994667
+}

@@ -1,0 +1,3 @@
+z_low_m,z_high_m,n_histories,n_times,direct_error_pct,reflected_error_pct,min_history_correlation
+0,11.5,342,2976342,0.13865893,199.88269162,0.999985303
+11.5,23,342,2976342,0.08660790,199.92720296,0.999983822

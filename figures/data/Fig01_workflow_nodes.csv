@@ -1,0 +1,28 @@
+node,panel,label
+1,a,Shared loading and preload-dependent response
+2,a,Lattice tower and space KK joint
+3,a,Weighted rainflow cycles from 342 bending-moment histories
+4,a,Oriented TC1-18 stresses for half and nominal preload
+5,b,Groups and paired contrasts
+6,b,Retain supports and masses
+7,b,Geometric or response-informed grouping
+8,b,Select a response pair and threshold
+9,b,Shared cycles and the FAT90 range law
+10,c,Edge extrema and threshold decisions
+11,c,"Knots, knees and endpoint order"
+12,c,Vertices and stationary points on all partition edges
+13,c,Linear or quadratic roots with polynomial fallback
+14,c,Feasibility and residual checks
+15,c,Mass-weighted contrast bounds
+16,c,"Above, below or unresolved"
+17,d,"Verification, damage attribution and sensitivity to calibration"
+18,d,Full sums under three history weight assignments
+19,d,Bernstein checks on selected cells
+20,d,Independent cycle counts on 4104 stress histories
+21,d,Loss of a ranking guarantee
+22,d,Common response scale and maximizing cyclic shift
+23,d,Weighted rows from panel (a) and the response pair
+24,d,Slope change times interval sensitivity
+25,d,TC1-18 contributions as percentages of nominal damage
+26,d,TC2-18 rank triangle inside the loss event for 128 informed cells
+27,d,Brackets on the smallest nodal error permitting a full-record tie

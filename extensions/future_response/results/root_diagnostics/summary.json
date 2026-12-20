@@ -1,0 +1,12 @@
+{
+  "warning_cell_occurrences": 423,
+  "near_multiple_cell_occurrences": 423,
+  "high_residual_cell_occurrences": 409,
+  "both_warning_types": 409,
+  "max_original_root_residual": 2.5465124540600743e-12,
+  "max_full_degree_bounds_discrepancy_normalized": 7.328096668628061e-16,
+  "full_degree_warning_cells": 31,
+  "representative_fixtures": 14,
+  "qualification": "The full-degree equations use the same geometric partition and root isolation as the reduced solver.",
+  "passed": true
+}

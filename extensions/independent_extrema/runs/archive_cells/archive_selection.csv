@@ -1,0 +1,9 @@
+case_id,source_file,archive_method,budget,eligible_nondegenerate_rows,selected_row,selection_position,hotspot_index,preload_A,preload_B,threshold_percent
+supp_geometry_128_row0001,results/preload_analysis/archive_geometry_128.mat,geometry,128,128,1,1,1,0.5,1,0.5
+supp_geometry_128_row0064,results/preload_analysis/archive_geometry_128.mat,geometry,128,128,64,2,2,0.5,1,-0.5
+supp_geometry_512_row0001,results/preload_analysis/archive_geometry_512.mat,geometry,512,512,1,1,1,0.5,1,0.5
+supp_geometry_512_row0256,results/preload_analysis/archive_geometry_512.mat,geometry,512,512,256,2,2,0.5,1,-0.5
+supp_decision_128_row0001,results/preload_analysis/archive_decision_128.mat,decision,128,128,1,1,1,0.5,1,0.5
+supp_decision_128_row0064,results/preload_analysis/archive_decision_128.mat,decision,128,128,64,2,2,0.5,1,-0.5
+supp_decision_512_row0001,results/preload_analysis/archive_decision_512.mat,decision,512,512,1,1,1,0.5,1,0.5
+supp_decision_512_row0256,results/preload_analysis/archive_decision_512.mat,decision,512,512,256,2,2,0.5,1,-0.5

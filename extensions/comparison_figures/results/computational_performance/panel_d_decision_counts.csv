@@ -1,0 +1,7 @@
+builder,cells,payload_KiB,resolved,tasks
+geometry,128,5,33,48
+geometry,512,20,37,48
+geometry,2048,80,45,48
+decision,128,5,42,48
+decision,512,20,45,48
+decision,2048,80,48,48

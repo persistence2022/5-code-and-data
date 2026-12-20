@@ -1,0 +1,19 @@
+{
+  "core_signature": "5ef9d53c804e12279017481c01dc3c6b62d11685aba6d9be78b60252457ae079",
+  "matlab": "24.2.0.2712019 (R2024b)",
+  "cycle_rows": 8256,
+  "mass": 1.0000000000000016,
+  "source": "Axial two-spring joint with free-face loading and reversible separation under prescribed endpoint weights.",
+  "primary_queries": 4,
+  "zero_controls": 2,
+  "all_numerical_checks_passed": true,
+  "all_primary_damage_ordered": true,
+  "kernel_order_normalized_residual": 0,
+  "zero_direct_exact": true,
+  "zero_raw_sharp_exact": true,
+  "all_primary_sharp_signs_resolved": true,
+  "machine_certified": false,
+  "independent_physical_experiment": false,
+  "protocol_sha256": "5e4061056447223725e96bb10b0d5002721949d6615fc288c5ebc46123f01817",
+  "entry_sha256": "87cd9d71c4b9142c733cf1f45e32ced31f8bd7d1aff98570834ffe6981050a30"
+}

@@ -1,0 +1,3 @@
+hotspot,n_stress_points,fitted_plot_arm_m,max_abs_My_minus_92p5Fx_kNm,max_abs_stress_difference_MPa,n_damage_points,max_abs_damage_difference,matches_at_four_decimals
+TC1-18,186,92.500142,3.231697,0.015560,6,0.00000746,6
+TC2-18,186,92.500321,4.411164,0.011740,6,0.00000796,6

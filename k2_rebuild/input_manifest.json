@@ -1,0 +1,24 @@
+{
+  "inputs": [
+    {
+      "path": "data/original_cycles.bin",
+      "sha256": "67df13719a232ec341858fc64f449781e5486f1de84737d4e1d0fbfbae0290a5",
+      "bytes": 4344216
+    },
+    {
+      "path": "data/original_cycles_shape.json",
+      "sha256": "daac2ea0e64fca4f13794a25f881a4c66f3ceacad92092cfb50a65088f95c75a",
+      "bytes": 20
+    },
+    {
+      "path": "data/source_metadata.json",
+      "sha256": "74304b7b7333b6b6126c1bfafd4e212456cc3a855923209ecbc5ed611afbd70b",
+      "bytes": 164499
+    },
+    {
+      "path": "data/known_coefficients_rule.mat",
+      "sha256": "39616f414ceae4190b33fd7e87b5685bddad913619cdf55640ad7ca1f23763f4",
+      "bytes": 256680
+    }
+  ]
+}

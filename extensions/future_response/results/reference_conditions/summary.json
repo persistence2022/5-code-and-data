@@ -1,0 +1,8 @@
+{
+  "frozen_archives": 6,
+  "reference_cases": 12,
+  "minimum_reference_lower": 3.742337342452002e-07,
+  "criterion": "LB = sum mass*Phi(max(0,s(vlo)-s(uhi))) minus disclosed double allowance >0",
+  "machine_certified": false,
+  "passed": true
+}

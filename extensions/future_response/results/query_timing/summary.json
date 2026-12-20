@@ -1,0 +1,76 @@
+{
+  "methods": [
+    {
+      "method": "direct",
+      "median_seconds": 0.4154765,
+      "min_seconds": 0.3782994,
+      "max_seconds": 0.4588615,
+      "repetitions": 7
+    },
+    {
+      "method": "fixed_K2",
+      "median_seconds": 0.0014776,
+      "min_seconds": 0.0011346,
+      "max_seconds": 0.0030009,
+      "repetitions": 7
+    },
+    {
+      "method": "rebuilt_query",
+      "median_seconds": 0.0007572,
+      "min_seconds": 0.0007167,
+      "max_seconds": 0.0021242,
+      "repetitions": 7
+    },
+    {
+      "method": "geometry_128",
+      "median_seconds": 1.795162,
+      "min_seconds": 1.715156,
+      "max_seconds": 2.1552736,
+      "repetitions": 7
+    },
+    {
+      "method": "geometry_512",
+      "median_seconds": 3.7616005,
+      "min_seconds": 3.5893552,
+      "max_seconds": 4.4303535,
+      "repetitions": 7
+    },
+    {
+      "method": "geometry_2048",
+      "median_seconds": 10.1221191,
+      "min_seconds": 10.0434102,
+      "max_seconds": 10.5481868,
+      "repetitions": 7
+    },
+    {
+      "method": "decision_128",
+      "median_seconds": 2.1105793,
+      "min_seconds": 2.0325731,
+      "max_seconds": 2.1581796,
+      "repetitions": 7
+    },
+    {
+      "method": "decision_512",
+      "median_seconds": 4.1421354,
+      "min_seconds": 3.972204,
+      "max_seconds": 5.7958551,
+      "repetitions": 7
+    },
+    {
+      "method": "decision_2048",
+      "median_seconds": 11.1351467,
+      "min_seconds": 10.9382659,
+      "max_seconds": 16.3350031,
+      "repetitions": 7
+    },
+    {
+      "method": "rebuild_with_read",
+      "median_seconds": 0.5189784,
+      "min_seconds": 0.4680351,
+      "max_seconds": 0.6428738,
+      "repetitions": 7
+    }
+  ],
+  "shared_response_model_storage_excluded": true,
+  "passed": true
+}

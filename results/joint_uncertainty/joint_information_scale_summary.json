@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "rows": 24,
+  "matlab": "24.2.0.2712019 (R2024b)",
+  "release": "2024b",
+  "threads": 8,
+  "aggregate_tolerance": 1E-10,
+  "max_containment_violation": 0,
+  "max_scale_corner_violation": 0,
+  "max_baseline_difference": 1.2328319599343889E-16,
+  "exploratory": true,
+  "physical_uncertainty_calibrated": false
+}
