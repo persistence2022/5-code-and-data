@@ -1,0 +1,29 @@
+{
+  "source": "Mendeley Data, DOI 10.17632/z9d3hw9szy.1. Twenty-eight destructive extended hollo-bolt (EHB) tensile specimens. CC BY 4.0.",
+  "purpose": "Numerical transfer of archive bounds to nonlinear response functions derived from independent experimental tensile records.",
+  "exclusions": {
+    "demb66": "factor-of-ten load-scale conflict between replicas/source figure; no correction inferred from image",
+    "demb106": "Pot1/Pot2 displacement-channel/scale inconsistency; no channel swap inferred"
+  },
+  "eligible": "Twelve retained parameter groups contain 24 physical specimens, with two replicates per group and a shared rig and normalization. C40 baseline aliases identify the same specimens.",
+  "preprocessing": "Preserve acquisition order and retain each record through its first full-record global load peak, inclusive. Select finite Pot1 and load values with Pot1 >= 0. Stable-sort this prefix by displacement, pool duplicate displacements using their arithmetic mean and count, and fit load with weighted pool-adjacent-violators regression (PAVA). Interpolate the fitted response at 33 equally spaced displacement knots. Report row exclusions, PAVA distortion, full-prefix fit error and source hashes.",
+  "functional": "J = integral psi(abs(P(v)-P(u))/(100 kN)) dmu, where psi(z) = z^5 for z < 1 and z^3 for z >= 1. This dimensionless numerical functional uses solver ordinates y = Rk*P/100 and multiplies the returned kernel by 1e7.",
+  "queries": "Twelve pairs compare distinct specimens with the same nominal parameters. The physical displacement domain is common to both retained prefixes and normalized by t = delta/commonMax. The deterministic triangular endpoint measure uses 129 equally spaced coordinates and uniform positive masses over u < v, summing to one. Every source uses this prescribed measure.",
+  "archives": "Geometry-only archives with 64 and 256 boxes are built from the synthetic endpoint measure before response queries. Box centres are geometric centres. External responses do not determine archive partitions.",
+  "metrics": [
+    "direct functional difference",
+    "all-method containment",
+    "normalized interval widths",
+    "sign coverage",
+    "fit residuals",
+    "query costs"
+  ],
+  "acceptance": {
+    "aggregate_normalized_tolerance": 1e-10,
+    "same_solver_and_methods_as_core": true,
+    "no_source_result_exclusion": "Any failure or unresolved query retained; only prealgorithm source-QC exclusions specified above"
+  },
+  "sensitivity": "A 65-knot response fit and a 257-coordinate direct reference separately evaluate response-fit and endpoint-measure discretization sensitivity.",
+  "evidence_scope": "The experimental records provide monotone tensile response functions. The endpoint measures and range functional define a numerical transfer benchmark.",
+  "design_timing": "Source metadata, response curves and quality-control records were inspected before archive-algorithm evaluation. The supplied source values are publisher-filtered and concrete-normalized."
+}

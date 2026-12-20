@@ -1,0 +1,54 @@
+{
+  "title": "Ideal elastic preloaded joint with unilateral separation: analytic numerical benchmark",
+  "mechanical_basis": "NASA TM-106943, Chambers (1995), free-surface load introduction with n = 1. The ideal model combines elastic bolt and member springs with unilateral joint separation.",
+  "mechanical_source_url": "https://ntrs.nasa.gov/citations/19960012183",
+  "mechanical_source_pdf": "https://ntrs.nasa.gov/api/citations/19960012183/downloads/19960012183.pdf",
+  "mechanical_source_location": "PDF pages 10-12, Fastener Axial Load, Eq. 17 and Figs. 4-5. Page 11 specifies free-surface loading with n = 1 and full applied-load transfer to the bolt after separation. The benchmark parameter values are prescribed analytical inputs.",
+  "stiffness_fraction_C": 0.2,
+  "preloads_kN": [
+    60,
+    80,
+    100
+  ],
+  "bolt_area_mm2": 1000,
+  "load_domain_kN": [
+    0,
+    200
+  ],
+  "load_nodes": 129,
+  "measure": "The 8256 strict endpoint pairs u < v from 129 load coordinates have equal positive masses summing to one.",
+  "response": "B(P)=max(P0+C*P,P); stress=1000*B(P)/area MPa. Psep=P0/(1-C). Memoryless reversible elastic opening/closing is assumed.",
+  "damage": "FAT90 range-only two-power functional with no mean-stress correction. This functional evaluates the prescribed ideal-joint response.",
+  "archives": {
+    "builder": "geometry",
+    "budgets": [
+      64,
+      256
+    ],
+    "response_training": false
+  },
+  "primary_pairs_kN": [
+    [
+      60,
+      100
+    ],
+    [
+      80,
+      100
+    ]
+  ],
+  "zero_change_control_domain_kN": [
+    0,
+    50
+  ],
+  "zero_change_control_budget": 64,
+  "checks": {
+    "continuity": "Two branch forces agree at Psep to 1e-12 relative force scale.",
+    "analytic_ranges": "All paired ranges agree with (C*(v-u)+(1-C)*[(v-Psep)_+-(u-Psep)_+])*1000/area to 1e-12 relative to the maximum range.",
+    "mechanical_ordering": "For every same-load endpoint pair, low-preload range and damage are no smaller than high-preload values to 1e-12 relative kernel scale; retain any failure.",
+    "bounds": "Normalized aggregate and local tolerances of 1e-10 in double precision with a feasible 5-by-5 grid.",
+    "zero_control": "When all endpoints remain below each separation load, the equal slopes yield zero direct difference and zero unpadded sharp extrema."
+  },
+  "execution_scope": "The benchmark reads the supplied core inputs and writes results under a separate run identifier. Individual elapsed query times are descriptive. Repeated performance measurements use the separate paired-timing workflow.",
+  "model_assumptions": "Elastic axial bolt and member springs with reversible unilateral opening and closing. Prying, bending, friction and plasticity are excluded."
+}

@@ -1,0 +1,6 @@
+{
+  "analysis": "Response attribution after observed opposite TC1 and TC2 signs",
+  "target": "Decompose positive/negative cycle contributions for all six preload states without exclusions",
+  "threshold_analysis": "The fixed study.json thresholds are -0.5, 0 and 0.5 percent. This analysis follows the initial TC1 and TC2 sign comparisons. It combines computed damage-difference bounds with archive-only baseline-damage bounds. A positive baseline lower bound is required for relative-change interpretation.",
+  "acceptance": "Retain all signs and enforce normalized aggregate containment 1e-10 with zero wrong resolved decisions"
+}

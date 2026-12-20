@@ -1,0 +1,35 @@
+{
+  "title": "When are compressed rainflow data sufficient for fatigue reassessment of lattice wind turbine supports?",
+  "basis": "Retained weighted cycle measures and six preload-response conditions per hotspot. Each beta = 1 curve is the nominal reference for its corresponding preload-response family.",
+  "primary_question": "Can exact cellwise extrema for PWL transfer and piecewise-power damage improve valid decision bounds, and what is the cost relative to shared derivative and separate bounds?",
+  "data_and_information": "Full cycle measures are used for offline archive construction and reference calculations. Query functions receive the archive G and response curves. Newly built G retains rectangular support enclosures and masses, with geometry-derived centres. The original archive also retains weighted centroids and row counts. Mass-support bounds use only the declared enclosure and mass information.",
+  "core_design": "Two welds each supply 15 preload pairs. Compare both builders at three budgets. The 14,981-cell partition gives two further half-versus-nominal comparisons. The informed score uses four contrasts based on preload fractions 0.6, 0.8 and 1 at each weld. All response curves were examined before choosing the score.",
+  "methods": [
+    "separate component intervals",
+    "standard separate-gradient Lipschitz bound for the difference, intersected with component bounds",
+    "shared-derivative difference bound",
+    "piecewise-polynomial boundary-extrema method",
+    "direct cycle summation",
+    "87-node positive quadrature K2 for the adjacent-preload interpolation family"
+  ],
+  "main_metrics": [
+    "containment of direct sum with stated numerical tolerance",
+    "interval width divided by full-record damage at the reference preload",
+    "strict sign coverage and number of incorrect signs",
+    "sharp/shared width ratio",
+    "query time and build time",
+    "actual serialized archive bytes and analytic payload bytes"
+  ],
+  "acceptance": {
+    "validity": "Aggregate tolerance 1e-10 times the sum of both damages. Local feasibility checks use the component scale in Table S3.",
+    "H1": "Compare the four bounds on all 182 queries using full sums and local extrema.",
+    "H2": "Compare decision coverage for both grouping rules at matching numerical payloads. Sharpness refers to labelled supports with specified masses.",
+    "H3": "Use the response transfer protocol for tensile tests with prescribed synthetic cycles. Assess sensitivity to the response fit and the endpoint measure separately.",
+    "cost": "Use seven in-memory repetitions after a warm-up for the two primary queries. Report construction time, array size and full-cycle storage separately."
+  },
+  "uncertainty": "Fixed finite-measure deterministic queries are evaluated using complete error and interval-width distributions, unresolved-decision counts, and timing medians and ranges.",
+  "output_isolation": "Input data are read-only. New results use distinct run identifiers and input, code and configuration signatures. Cache reuse requires an exact dependency signature match.",
+  "analysis_sequence": "Module checks precede small-scale pipeline checks and formal calculation. The experimental tensile-response benchmark has its own source-quality-control and evaluation specification.",
+  "theoretical_basis": "Cell-mass integral bounds use existing optimal-uncertainty and evidence-theory principles. Piecewise-linear response and piecewise-power kernels determine the finite boundary-extrema computation.",
+  "external_response_source": "The experimental tensile-response benchmark uses the Mendeley Data source and quality-control rules specified in external_protocol.json."
+}

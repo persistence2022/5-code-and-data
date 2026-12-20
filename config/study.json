@@ -1,0 +1,48 @@
+{
+  "seed": 20261013,
+  "budgets": [
+    128,
+    512,
+    2048
+  ],
+  "builders": [
+    "geometry",
+    "decision"
+  ],
+  "hotspots": [
+    "TC1-18",
+    "TC2-18"
+  ],
+  "preloads": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1
+  ],
+  "training_preloads": [
+    0.6,
+    0.8,
+    1
+  ],
+  "reference_beta": 1.0,
+  "timing_repeats": 7,
+  "sharp_original_primary_only": true,
+  "aggregate_tolerance": 1e-10,
+  "witness_tolerance": 1e-10,
+  "local_grid": 5,
+  "thresholds_pct": [
+    -0.5,
+    0,
+    0.5
+  ],
+  "arithmetic": "binary64, round to nearest",
+  "sn": {
+    "FAT": 90.0,
+    "Nref": 2000000.0,
+    "Nknee": 10000000.0,
+    "high_exponent": 3,
+    "low_exponent": 5
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "thresholds_pct": [
+    -0.5,
+    0,
+    0.5
+  ],
+  "threshold_scope": "For each of the 182 cases at all three thresholds, compare four bounds on PhiA-(1+tau)PhiB with four combinations of separate bounds on the difference and reference damage. Each comparison uses identical groups and responses.",
+  "containment_tolerance": 1e-10,
+  "local_tolerance": 1e-10,
+  "nesting_tolerance": 1e-10,
+  "normalization": "Threshold verification uses DA + (1 + tau) DB. Mechanism reconstruction uses DA + DB.",
+  "criterion_basis": "The fixed 1e-10 normalized tolerance assesses ordinary-double numerical agreement.",
+  "local_grid": 5,
+  "mechanism_scope": "All 12 hotspot and preload comparisons against beta = 1 are included, with two identity controls. The response-slope decomposition provides an exact finite-difference attribution of the computed damage changes.",
+  "mechanism_criteria": "The reconstruction tolerance is 1e-10. Secant sensitivities and overlaps must be nonnegative. Constant response offsets preserve all ranges. The slope condition tests ordering over all ordered endpoint pairs on the common domain.",
+  "relative_interpretation": "Relative decisions require a strictly positive lower bound on reference damage across all placements."
+}

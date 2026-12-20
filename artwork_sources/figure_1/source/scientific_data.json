@@ -1,0 +1,832 @@
+{
+  "scope": "Preload responses, grouped-cycle decisions, independent checks, damage contributions, ordering loss and nodal stress sensitivity.",
+  "hotspots": {
+    "TC1-18": {
+      "responses": [
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -504900.0,
+          "oriented_A_MPa": -826.273992318047,
+          "oriented_B_MPa": -696.885286529726,
+          "difference_MPa": -129.38870578832,
+          "centred_difference_MPa": -121.801068562935
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -471240.0,
+          "oriented_A_MPa": -757.69518012624,
+          "oriented_B_MPa": -627.130436134201,
+          "difference_MPa": -130.56474399204,
+          "centred_difference_MPa": -122.977106766654
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -437580.0,
+          "oriented_A_MPa": -688.661552045153,
+          "oriented_B_MPa": -557.517021770746,
+          "difference_MPa": -131.144530274407,
+          "centred_difference_MPa": -123.556893049021
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -403920.0,
+          "oriented_A_MPa": -618.972228147941,
+          "oriented_B_MPa": -489.327922299843,
+          "difference_MPa": -129.644305848099,
+          "centred_difference_MPa": -122.056668622713
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -370260.0,
+          "oriented_A_MPa": -549.28290425073,
+          "oriented_B_MPa": -421.138822828939,
+          "difference_MPa": -128.144081421791,
+          "centred_difference_MPa": -120.556444196405
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -336600.0,
+          "oriented_A_MPa": -478.970884132602,
+          "oriented_B_MPa": -357.052875413744,
+          "difference_MPa": -121.918008718858,
+          "centred_difference_MPa": -114.330371493472
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -302940.0,
+          "oriented_A_MPa": -408.3175175285,
+          "oriented_B_MPa": -297.904113675606,
+          "difference_MPa": -110.413403852894,
+          "centred_difference_MPa": -102.825766627509
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -269280.0,
+          "oriented_A_MPa": -337.720541473031,
+          "oriented_B_MPa": -244.369816346657,
+          "difference_MPa": -93.3507251263741,
+          "centred_difference_MPa": -85.7630879009888
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -235620.0,
+          "oriented_A_MPa": -267.977278944696,
+          "oriented_B_MPa": -197.798057763007,
+          "difference_MPa": -70.179221181689,
+          "centred_difference_MPa": -62.5915839563037
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -201960.0,
+          "oriented_A_MPa": -200.371257027939,
+          "oriented_B_MPa": -155.724752839125,
+          "difference_MPa": -44.6465041888136,
+          "centred_difference_MPa": -37.0588669634283
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -168300.0,
+          "oriented_A_MPa": -140.042870529825,
+          "oriented_B_MPa": -116.854631823626,
+          "difference_MPa": -23.188238706199,
+          "centred_difference_MPa": -15.6006014808137
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -134640.0,
+          "oriented_A_MPa": -91.9437782625643,
+          "oriented_B_MPa": -80.1217696837058,
+          "difference_MPa": -11.8220085788585,
+          "centred_difference_MPa": -4.23437135347321
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -100980.0,
+          "oriented_A_MPa": -52.6620375475331,
+          "oriented_B_MPa": -44.603504337079,
+          "difference_MPa": -8.0585332104541,
+          "centred_difference_MPa": -0.470895985068779
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -67320.0,
+          "oriented_A_MPa": -16.8231977092787,
+          "oriented_B_MPa": -9.4897328294041,
+          "difference_MPa": -7.33346487987455,
+          "centred_difference_MPa": 0.254172345510774
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": -33660.0,
+          "oriented_A_MPa": 18.8305649195692,
+          "oriented_B_MPa": 26.2911159721992,
+          "difference_MPa": -7.46055105262993,
+          "centred_difference_MPa": 0.127086172755391
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 0.0,
+          "oriented_A_MPa": 54.4843275484171,
+          "oriented_B_MPa": 62.0719647738025,
+          "difference_MPa": -7.58763722538532,
+          "centred_difference_MPa": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 33660.0,
+          "oriented_A_MPa": 90.0324718387988,
+          "oriented_B_MPa": 97.536694210537,
+          "difference_MPa": -7.50422237173819,
+          "centred_difference_MPa": 0.0834148536471275
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 67320.0,
+          "oriented_A_MPa": 125.524055824059,
+          "oriented_B_MPa": 132.960067382897,
+          "difference_MPa": -7.43601155883775,
+          "centred_difference_MPa": 0.151625666547574
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 100980.0,
+          "oriented_A_MPa": 161.056968529606,
+          "oriented_B_MPa": 168.426798949084,
+          "difference_MPa": -7.3698304194784,
+          "centred_difference_MPa": 0.217806805906918
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 134640.0,
+          "oriented_A_MPa": 196.536913064212,
+          "oriented_B_MPa": 203.844494139576,
+          "difference_MPa": -7.3075810753646,
+          "centred_difference_MPa": 0.280056150020727
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 168300.0,
+          "oriented_A_MPa": 231.998498130973,
+          "oriented_B_MPa": 239.246563341527,
+          "difference_MPa": -7.24806521055459,
+          "centred_difference_MPa": 0.339572014830736
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 201960.0,
+          "oriented_A_MPa": 267.447752232496,
+          "oriented_B_MPa": 274.633936636869,
+          "difference_MPa": -7.18618440437206,
+          "centred_difference_MPa": 0.401452821013265
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 235620.0,
+          "oriented_A_MPa": 310.802092636131,
+          "oriented_B_MPa": 317.93396740334,
+          "difference_MPa": -7.13187476720896,
+          "centred_difference_MPa": 0.455762458176366
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 269280.0,
+          "oriented_A_MPa": 338.312052059615,
+          "oriented_B_MPa": 345.370782759055,
+          "difference_MPa": -7.05873069943942,
+          "centred_difference_MPa": 0.528906525945899
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 302940.0,
+          "oriented_A_MPa": 373.726840509601,
+          "oriented_B_MPa": 380.724906686628,
+          "difference_MPa": -6.99806617702694,
+          "centred_difference_MPa": 0.58957104835838
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 336600.0,
+          "oriented_A_MPa": 409.130280597626,
+          "oriented_B_MPa": 416.071252518982,
+          "difference_MPa": -6.94097192135609,
+          "centred_difference_MPa": 0.646665304029227
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 370260.0,
+          "oriented_A_MPa": 444.530677409393,
+          "oriented_B_MPa": 451.415187898047,
+          "difference_MPa": -6.88451048865329,
+          "centred_difference_MPa": 0.703126736732031
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 403920.0,
+          "oriented_A_MPa": 493.679620956706,
+          "oriented_B_MPa": 500.523672634525,
+          "difference_MPa": -6.84405167781836,
+          "centred_difference_MPa": 0.743585547566965
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 437580.0,
+          "oriented_A_MPa": 530.209060030992,
+          "oriented_B_MPa": 537.001603275843,
+          "difference_MPa": -6.792543244851,
+          "centred_difference_MPa": 0.795093980534318
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 471240.0,
+          "oriented_A_MPa": 550.67845403212,
+          "oriented_B_MPa": 557.408333784285,
+          "difference_MPa": -6.72987975216461,
+          "centred_difference_MPa": 0.857757473220715
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "load_kNm": 504900.0,
+          "oriented_A_MPa": 586.058425569396,
+          "oriented_B_MPa": 592.742909899229,
+          "difference_MPa": -6.68448432983337,
+          "centred_difference_MPa": 0.903152895551955
+        }
+      ],
+      "intervals": [
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 1.0,
+          "load_lo_kNm": -504900.0,
+          "load_hi_kNm": -471240.0,
+          "slope_A_MPa_per_kNm": 0.00203739786666091,
+          "slope_B_MPa_per_kNm": 0.0020723366130578,
+          "slope_difference_MPa_per_kNm": -3.49387463968918e-05,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": -0.0,
+          "contribution_pct_DB": -0.0,
+          "cumulative_change_pct": -0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 2.0,
+          "load_lo_kNm": -471240.0,
+          "load_hi_kNm": -437580.0,
+          "slope_A_MPa_per_kNm": 0.002050909925166,
+          "slope_B_MPa_per_kNm": 0.0020681347107384,
+          "slope_difference_MPa_per_kNm": -1.72247855724028e-05,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": -0.0,
+          "contribution_pct_DB": -0.0,
+          "cumulative_change_pct": -0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 3.0,
+          "load_lo_kNm": -437580.0,
+          "load_hi_kNm": -403920.0,
+          "slope_A_MPa_per_kNm": 0.00207038989593617,
+          "slope_B_MPa_per_kNm": 0.00202581994863052,
+          "slope_difference_MPa_per_kNm": 4.45699473056471e-05,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 4.0,
+          "load_lo_kNm": -403920.0,
+          "load_hi_kNm": -370260.0,
+          "slope_A_MPa_per_kNm": 0.00207038989593617,
+          "slope_B_MPa_per_kNm": 0.00202581994863052,
+          "slope_difference_MPa_per_kNm": 4.45699473056488e-05,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 5.0,
+          "load_lo_kNm": -370260.0,
+          "load_hi_kNm": -336600.0,
+          "slope_A_MPa_per_kNm": 0.0020888894865754,
+          "slope_B_MPa_per_kNm": 0.0019039200063932,
+          "slope_difference_MPa_per_kNm": 0.000184969480182199,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 6.0,
+          "load_lo_kNm": -336600.0,
+          "load_hi_kNm": -302940.0,
+          "slope_A_MPa_per_kNm": 0.00209903049923059,
+          "slope_B_MPa_per_kNm": 0.00175724188170346,
+          "slope_difference_MPa_per_kNm": 0.000341788617527131,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 7.0,
+          "load_lo_kNm": -302940.0,
+          "load_hi_kNm": -269280.0,
+          "slope_A_MPa_per_kNm": 0.00209735520069724,
+          "slope_B_MPa_per_kNm": 0.00159044258255938,
+          "slope_difference_MPa_per_kNm": 0.00050691261813786,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 8.0,
+          "load_lo_kNm": -269280.0,
+          "load_hi_kNm": -235620.0,
+          "slope_A_MPa_per_kNm": 0.0020719923508121,
+          "slope_B_MPa_per_kNm": 0.00138359354080957,
+          "slope_difference_MPa_per_kNm": 0.000688398810002528,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 9.0,
+          "load_lo_kNm": -235620.0,
+          "load_hi_kNm": -201960.0,
+          "slope_A_MPa_per_kNm": 0.00200849738314785,
+          "slope_B_MPa_per_kNm": 0.00124994964123236,
+          "slope_difference_MPa_per_kNm": 0.00075854774191549,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 10.0,
+          "load_lo_kNm": -201960.0,
+          "load_hi_kNm": -168300.0,
+          "slope_A_MPa_per_kNm": 0.00179228718057381,
+          "slope_B_MPa_per_kNm": 0.00115478672060308,
+          "slope_difference_MPa_per_kNm": 0.000637500459970725,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 11.0,
+          "load_lo_kNm": -168300.0,
+          "load_hi_kNm": -134640.0,
+          "slope_A_MPa_per_kNm": 0.00142896887306181,
+          "slope_B_MPa_per_kNm": 0.0010912912103363,
+          "slope_difference_MPa_per_kNm": 0.000337677662725505,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.0
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 12.0,
+          "load_lo_kNm": -134640.0,
+          "load_hi_kNm": -100980.0,
+          "slope_A_MPa_per_kNm": 0.00116701546984644,
+          "slope_B_MPa_per_kNm": 0.00105520693246069,
+          "slope_difference_MPa_per_kNm": 0.000111808537385752,
+          "sensitivity_K_kNm_per_MPa": 1.51162213762166e-07,
+          "damage_contribution": 1.69012260287402e-11,
+          "contribution_pct_DB": 0.000755661045054108,
+          "cumulative_change_pct": 0.000755661045054108
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 13.0,
+          "load_lo_kNm": -100980.0,
+          "load_hi_kNm": -67320.0,
+          "slope_A_MPa_per_kNm": 0.00106473083298439,
+          "slope_B_MPa_per_kNm": 0.00104318988436349,
+          "slope_difference_MPa_per_kNm": 2.15409486209019e-05,
+          "sensitivity_K_kNm_per_MPa": 1.52954036926331e-06,
+          "damage_contribution": 3.29477505078962e-11,
+          "contribution_pct_DB": 0.00147310801823734,
+          "cumulative_change_pct": 0.00222876906329145
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 14.0,
+          "load_lo_kNm": -67320.0,
+          "load_hi_kNm": -33660.0,
+          "slope_A_MPa_per_kNm": 0.00105923240133238,
+          "slope_B_MPa_per_kNm": 0.00106300798578738,
+          "slope_difference_MPa_per_kNm": -3.77558445500254e-06,
+          "sensitivity_K_kNm_per_MPa": 5.56493057522555e-06,
+          "damage_contribution": -2.10108653729899e-11,
+          "contribution_pct_DB": -0.000939404777987469,
+          "cumulative_change_pct": 0.00128936428530398
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 15.0,
+          "load_lo_kNm": -33660.0,
+          "load_hi_kNm": 0.0,
+          "slope_A_MPa_per_kNm": 0.00105923240133238,
+          "slope_B_MPa_per_kNm": 0.00106300798578738,
+          "slope_difference_MPa_per_kNm": -3.77558445500254e-06,
+          "sensitivity_K_kNm_per_MPa": 1.92974978126455e-05,
+          "damage_contribution": -7.28593327618698e-11,
+          "contribution_pct_DB": -0.00325757193254242,
+          "cumulative_change_pct": -0.00196820764723844
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 16.0,
+          "load_lo_kNm": 0.0,
+          "load_hi_kNm": 33660.0,
+          "slope_A_MPa_per_kNm": 0.00105609460161562,
+          "slope_B_MPa_per_kNm": 0.00105361644197072,
+          "slope_difference_MPa_per_kNm": 2.47815964489386e-06,
+          "sensitivity_K_kNm_per_MPa": 0.000128767646490678,
+          "damage_contribution": 3.19106785101157e-10,
+          "contribution_pct_DB": 0.0142674008562071,
+          "cumulative_change_pct": 0.0122991932089686
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 17.0,
+          "load_lo_kNm": 33660.0,
+          "load_hi_kNm": 67320.0,
+          "slope_A_MPa_per_kNm": 0.00105441425981165,
+          "slope_B_MPa_per_kNm": 0.00105238779478193,
+          "slope_difference_MPa_per_kNm": 2.026465029722e-06,
+          "sensitivity_K_kNm_per_MPa": 0.00216890842828465,
+          "damage_contribution": 4.39521708258816e-09,
+          "contribution_pct_DB": 0.196512035767136,
+          "cumulative_change_pct": 0.208811228976104
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 18.0,
+          "load_lo_kNm": 67320.0,
+          "load_hi_kNm": 100980.0,
+          "slope_A_MPa_per_kNm": 0.00105564208869716,
+          "slope_B_MPa_per_kNm": 0.00105367592294079,
+          "slope_difference_MPa_per_kNm": 1.966165756368e-06,
+          "sensitivity_K_kNm_per_MPa": 0.00446742287892154,
+          "damage_contribution": 8.78369388375047e-09,
+          "contribution_pct_DB": 0.392722710668642,
+          "cumulative_change_pct": 0.601533939644746
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 19.0,
+          "load_lo_kNm": 100980.0,
+          "load_hi_kNm": 134640.0,
+          "slope_A_MPa_per_kNm": 0.0010540684650804,
+          "slope_B_MPa_per_kNm": 0.00105221910845195,
+          "slope_difference_MPa_per_kNm": 1.84935662845523e-06,
+          "sensitivity_K_kNm_per_MPa": 0.00103988602064312,
+          "damage_contribution": 1.92312010511429e-09,
+          "contribution_pct_DB": 0.0859835224926313,
+          "cumulative_change_pct": 0.687517462137377
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 20.0,
+          "load_lo_kNm": 134640.0,
+          "load_hi_kNm": 168300.0,
+          "slope_A_MPa_per_kNm": 0.00105352302634465,
+          "slope_B_MPa_per_kNm": 0.00105175487825166,
+          "slope_difference_MPa_per_kNm": 1.76814809298913e-06,
+          "sensitivity_K_kNm_per_MPa": 2.01030002494388e-06,
+          "damage_contribution": 3.55450815544052e-12,
+          "contribution_pct_DB": 0.000158923580030587,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 21.0,
+          "load_lo_kNm": 168300.0,
+          "load_hi_kNm": 201960.0,
+          "slope_A_MPa_per_kNm": 0.00105315668750813,
+          "slope_B_MPa_per_kNm": 0.00105131827971899,
+          "slope_difference_MPa_per_kNm": 1.83840778914218e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 22.0,
+          "load_lo_kNm": 201960.0,
+          "load_hi_kNm": 235620.0,
+          "slope_A_MPa_per_kNm": 0.00128800773629337,
+          "slope_B_MPa_per_kNm": 0.00128639425925347,
+          "slope_difference_MPa_per_kNm": 1.61347703990207e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 23.0,
+          "load_lo_kNm": 235620.0,
+          "load_hi_kNm": 269280.0,
+          "slope_A_MPa_per_kNm": 0.000817289347102909,
+          "slope_B_MPa_per_kNm": 0.000815116320728295,
+          "slope_difference_MPa_per_kNm": 2.17302637461479e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 24.0,
+          "load_lo_kNm": 269280.0,
+          "load_hi_kNm": 302940.0,
+          "slope_A_MPa_per_kNm": 0.00105213275252484,
+          "slope_B_MPa_per_kNm": 0.00105033047913171,
+          "slope_difference_MPa_per_kNm": 1.80227339312191e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 25.0,
+          "load_lo_kNm": 302940.0,
+          "load_hi_kNm": 336600.0,
+          "slope_A_MPa_per_kNm": 0.00105179560570484,
+          "slope_B_MPa_per_kNm": 0.00105009940084237,
+          "slope_difference_MPa_per_kNm": 1.69620486247316e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 26.0,
+          "load_lo_kNm": 336600.0,
+          "load_hi_kNm": 370260.0,
+          "slope_A_MPa_per_kNm": 0.00105170519345714,
+          "slope_B_MPa_per_kNm": 0.00105002778903935,
+          "slope_difference_MPa_per_kNm": 1.6774044177899e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 27.0,
+          "load_lo_kNm": 370260.0,
+          "load_hi_kNm": 403920.0,
+          "slope_A_MPa_per_kNm": 0.0014601587506629,
+          "slope_B_MPa_per_kNm": 0.00145895676578961,
+          "slope_difference_MPa_per_kNm": 1.20198487328985e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 28.0,
+          "load_lo_kNm": 403920.0,
+          "load_hi_kNm": 437580.0,
+          "slope_A_MPa_per_kNm": 0.00108524774433408,
+          "slope_B_MPa_per_kNm": 0.00108371748785852,
+          "slope_difference_MPa_per_kNm": 1.53025647556021e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 29.0,
+          "load_lo_kNm": 437580.0,
+          "load_hi_kNm": 471240.0,
+          "slope_A_MPa_per_kNm": 0.000608122222255756,
+          "slope_B_MPa_per_kNm": 0.000606260561748139,
+          "slope_difference_MPa_per_kNm": 1.86166050761727e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        },
+        {
+          "hotspot": "TC1-18",
+          "beta_A": 0.5,
+          "beta_B": 1.0,
+          "interval": 30.0,
+          "load_lo_kNm": 471240.0,
+          "load_hi_kNm": 504900.0,
+          "slope_A_MPa_per_kNm": 0.0010510983819749,
+          "slope_B_MPa_per_kNm": 0.00104974973603517,
+          "slope_difference_MPa_per_kNm": 1.3486459397279e-06,
+          "sensitivity_K_kNm_per_MPa": 0.0,
+          "damage_contribution": 0.0,
+          "contribution_pct_DB": 0.0,
+          "cumulative_change_pct": 0.687676385717408
+        }
+      ]
+    }
+  },
+  "conditions": {
+    "theory": "Commonly oriented monotone piecewise-linear responses; third/fifth-power damage law; labelled order-clipped rectangular endpoint supports and prescribed masses",
+    "mechanism": "Preload fraction 1.0 to 0.5; original scalar-cycle measure; FAT90/Miner law; 168.3 m moment mapping; fixed supplied response maps"
+  },
+  "source_files": [
+    {
+      "path": "data/Fig09_response_differences.csv",
+      "sha256": "518405a881666881d39430c48260115e12906a3ba71ac128696df231433da8e1",
+      "selection": "hotspot TC1-18; beta_A=0.5 and beta_B=1"
+    },
+    {
+      "path": "data/Fig09_interval_attribution.csv",
+      "sha256": "734c4cbd3026856f4c72b6258cce81dddc87f40b7082f80a849dead776784dda",
+      "selection": "hotspot TC1-18; beta_A=0.5 and beta_B=1"
+    },
+    {
+      "path": "../../../results/order_probability/order_probability.csv",
+      "sha256": "4295a92a208e22b4e75931962e81d1d4f19f3e801d7e05abce6772fd84762c9a",
+      "selection": "TC2-18, beta_A=0.5, beta_B=1, uniform, epsilon=0.001"
+    },
+    {
+      "path": "../../../extensions/ordinate_bounds/results/radii.csv",
+      "sha256": "4effeef63c816f967f7879a0f29cafdfe62154b129153632bfe821ea5ed080dd",
+      "selection": "Both welds at half versus nominal preload. Full record with primary weights and unit scales."
+    },
+    {
+      "path": "../../../extensions/input_sensitivity/results/rainflow_summary.csv",
+      "sha256": "198527336970728fe5b6d5a88aa2bfea02130e8b7c7a73313d65002d8a7de34a",
+      "selection": "Stress-domain rainflow checks across twelve maps and 342 histories."
+    },
+    {
+      "path": "../../../extensions/input_sensitivity/results/weight_checks.csv",
+      "sha256": "1071271616c7d66242bdf968de216916b43df6d8943335dfea68d94506a92417",
+      "selection": "Three sets of history weights for two welds."
+    }
+  ],
+  "scale_dependence": {
+    "units": "fractions",
+    "rows": [
+      {
+        "pair_id": "26",
+        "hotspot": "TC2-18",
+        "beta_A": "0.5",
+        "beta_B": "1",
+        "beta_high": "1",
+        "beta_low": "0.5",
+        "epsilon": "0.001",
+        "builder": "decision",
+        "cells": "128",
+        "law": "uniform",
+        "intervals": "1024",
+        "product_lower": "0.243436813354492",
+        "product_upper": "0.244802474975586",
+        "supremum_lower": "0.697265625",
+        "supremum_upper": "0.69921875",
+        "coarse_product_lower": "0.242420196533203",
+        "coarse_product_upper": "0.245151519775391",
+        "coarse_supremum_lower": "0.6953125",
+        "coarse_supremum_upper": "0.69921875"
+      }
+    ],
+    "display": "The abscissa at the cyclic shift break equals the lower bound on the maximum probability. The shaded triangle lies inside the inner staircase."
+  },
+  "half_preload": {
+    "nodal_radii_MPa": [
+      {
+        "weld": "TC1-18",
+        "lower": 0.021574129350483418,
+        "upper": 0.022388712503015995,
+        "label_lower": "0.02157",
+        "label_upper": "0.02239"
+      },
+      {
+        "weld": "TC2-18",
+        "lower": 0.021072198636829853,
+        "upper": 0.021812941879034042,
+        "label_lower": "0.02107",
+        "label_upper": "0.02182"
+      }
+    ],
+    "stress_histories": 4104,
+    "history_weights": [
+      "Mean",
+      "Sheet",
+      "Text"
+    ],
+    "graph_domain_MPa": [
+      0.021,
+      0.0225
+    ],
+    "rounding": "Draw the unrounded bracket. Round the displayed lower endpoint down and the upper endpoint up to five decimal places in MPa."
+  }
+}

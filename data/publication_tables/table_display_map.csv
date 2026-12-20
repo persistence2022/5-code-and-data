@@ -1,0 +1,16 @@
+﻿display,source
+Table S8,Table_S8_height_sensitivity.csv
+Table S9,Table_S9_response_fit_sensitivity.csv
+Table S10,../../extensions/future_response/results/response_updates/point_results.csv
+Table S11,../../extensions/independent_extrema/runs/global_extrema/case_results.csv
+Table S12,../../extensions/scale_robustness/results/scale_sensitivity/scale_margins.csv
+Table S13,Table_S13_scale_dependence.csv
+Table S14,../../results/order_probability/order_probability.csv
+Table 5,../../extensions/input_sensitivity/results/weight_checks.csv
+Table 6 (unit scales),../../extensions/ordinate_bounds/results/radii.csv
+Table 6 (joint perturbations),../../extensions/ordinate_bounds/results/joint_radii.csv
+Table S15,../../extensions/legacy_comparison/results/preload_comparison.csv
+Table S16,../../extensions/input_sensitivity/results/response_checks.csv
+Table S17,../../extensions/input_sensitivity/results/rainflow_summary.csv
+Table S18,../../extensions/input_sensitivity/results/weight_checks.csv
+Table S19,../../extensions/input_sensitivity/results/paired_counts.csv

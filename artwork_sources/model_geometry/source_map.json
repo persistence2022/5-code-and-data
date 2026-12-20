@@ -1,0 +1,1110 @@
+[
+  {
+    "name": "tower",
+    "supplied_file": "熊川楠_东方风电桁架塔整体结构示意图_20230525.dwg",
+    "supplied_file_sha256": "fe3cc8dd82c4e7d8b2c38117c50ec3fdb07e8ff43a04ae050927d71570bc47a7",
+    "native_file": "native/tower_model_for_figure.dwg",
+    "native_file_sha256": "4401b093eac25328225df7f62ba8afdc03c796a9744fe4e02a195584f1b4b42e",
+    "drawing_units": "millimetres (INSUNITS=4)",
+    "view_vector": [
+      -1,
+      -1,
+      0.12
+    ],
+    "selected_objects": [
+      {
+        "handle": "1D1F",
+        "type": "3DSOLID",
+        "layer": "塔柱法兰"
+      },
+      {
+        "handle": "1D1E",
+        "type": "3DSOLID",
+        "layer": "塔柱法兰"
+      },
+      {
+        "handle": "1D1D",
+        "type": "3DSOLID",
+        "layer": "塔柱法兰"
+      },
+      {
+        "handle": "1D1C",
+        "type": "3DSOLID",
+        "layer": "塔柱法兰"
+      },
+      {
+        "handle": "1D1B",
+        "type": "3DSOLID",
+        "layer": "塔柱法兰"
+      },
+      {
+        "handle": "1D1A",
+        "type": "3DSOLID",
+        "layer": "塔柱法兰"
+      },
+      {
+        "handle": "1393",
+        "type": "SURFACE",
+        "layer": "斜杆"
+      },
+      {
+        "handle": "138F",
+        "type": "3DSOLID",
+        "layer": "斜杆"
+      },
+      {
+        "handle": "12AB",
+        "type": "3DSOLID",
+        "layer": "塔柱法兰"
+      },
+      {
+        "handle": "12A8",
+        "type": "3DSOLID",
+        "layer": "转换节点法兰"
+      }
+    ],
+    "projection_pdf": "projections/tower_model_projection.pdf",
+    "projection_pdf_sha256": "e9752e0d3dafc20cadcc6d47b82f26c496c768fa6130862fa21318aa44cd0997",
+    "geometry_json": "geometry/tower_geometry.json",
+    "selection_rule": "Original structural lattice/tower/nacelle solids and rotor surface; reference cylinder and construction objects excluded."
+  },
+  {
+    "name": "joint",
+    "supplied_file": "空间KK节点(30-28)-1127.dwg",
+    "supplied_file_sha256": "2cb7bd0a5da55e0131f2d43342f1d3449ea9d9e721f9413c0c733d29539c5ea5",
+    "native_file": "native/kk_joint_model_for_figure.dwg",
+    "native_file_sha256": "1bc00cf5e629a84c94f3d699d785a13c39663320c0486ba0da5efe1b14fbe569",
+    "drawing_units": "millimetres (INSUNITS=4)",
+    "view_vector": [
+      1,
+      1,
+      0.25
+    ],
+    "selected_objects": [
+      {
+        "handle": "BA8",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA7",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA6",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA5",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA4",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA3",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA2",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA1",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "BA0",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B9F",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B9E",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B9D",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B9C",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B9B",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B9A",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B99",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B98",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B97",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B96",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B95",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B94",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B93",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B92",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B91",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B90",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B8F",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B8E",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B8D",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B8C",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B8B",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B8A",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B89",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B88",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B87",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B86",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B85",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B84",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B83",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B82",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B81",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B80",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B7F",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B7E",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B7D",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B7C",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B7B",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B7A",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B79",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B78",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B77",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B76",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B75",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B74",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B73",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B72",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B71",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B70",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B6F",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "B65",
+        "type": "3DSOLID",
+        "layer": "塔柱"
+      },
+      {
+        "handle": "B61",
+        "type": "3DSOLID",
+        "layer": "斜杆"
+      },
+      {
+        "handle": "B60",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "B5D",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "B4F",
+        "type": "3DSOLID",
+        "layer": "斜杆"
+      },
+      {
+        "handle": "B4E",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "B4B",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "B1D",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B1C",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B1B",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B1A",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B19",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B18",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B17",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B16",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B15",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B14",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B13",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B12",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B11",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B10",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B0F",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B0E",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B0D",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B0C",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B0B",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B0A",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B09",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B08",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B07",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B06",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B05",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B04",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B03",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B02",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B01",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "B00",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "AFF",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "AFE",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "AFD",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "AFC",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "AFB",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "AFA",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "AF9",
+        "type": "LINE",
+        "layer": "斜杆"
+      },
+      {
+        "handle": "AF8",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AF7",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AF6",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AF5",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AF4",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AF2",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AF1",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AF0",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AEF",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AEE",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AED",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AEC",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AEB",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AEA",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE9",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE8",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE7",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE6",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE5",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE4",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE3",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE2",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE1",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AE0",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ADF",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ADE",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ADD",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ADC",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ADB",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ADA",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD9",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD8",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD7",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD6",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD5",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD4",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD3",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD2",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD1",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AD0",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ACF",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ACE",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ACD",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ACC",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ACB",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ACA",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC9",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC8",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC7",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC5",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC4",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC3",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC2",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC1",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "AC0",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ABF",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ABE",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "ABD",
+        "type": "LINE",
+        "layer": "法兰螺栓"
+      },
+      {
+        "handle": "A5B",
+        "type": "3DSOLID",
+        "layer": "斜杆"
+      },
+      {
+        "handle": "A5A",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "A57",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "A51",
+        "type": "3DSOLID",
+        "layer": "塔柱"
+      },
+      {
+        "handle": "A49",
+        "type": "3DSOLID",
+        "layer": "斜杆"
+      },
+      {
+        "handle": "A48",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "A45",
+        "type": "3DSOLID",
+        "layer": "节点板"
+      },
+      {
+        "handle": "9FF",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9FE",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9FD",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9FC",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9FB",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9FA",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F9",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F8",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F7",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F6",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F5",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F4",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F3",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F2",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F1",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9F0",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9EF",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9EE",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9ED",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9EC",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9EB",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9EA",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E9",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E8",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E7",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E6",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E5",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E4",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E3",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E2",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E1",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9E0",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9DF",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9DE",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9DD",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9DC",
+        "type": "LINE",
+        "layer": "节点板螺栓"
+      },
+      {
+        "handle": "9DA",
+        "type": "LINE",
+        "layer": "斜杆"
+      }
+    ],
+    "projection_pdf": "projections/joint_model_projection.pdf",
+    "projection_pdf_sha256": "827e3891de783ef9535ad8b9645526303ef3959fd1b6b19f166424e148e29884",
+    "geometry_json": "geometry/joint_geometry.json",
+    "selection_rule": "Original two-column/four-brace assembly, eight gusset plates and source bolt-line geometry; off-layer construction/reference geometry excluded."
+  }
+]

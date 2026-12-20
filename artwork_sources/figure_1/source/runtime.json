@@ -1,0 +1,16 @@
+{
+  "layout": "Microsoft PowerPoint",
+  "native_geometry": "AutoCAD projections in DrawingML",
+  "equations": "Office Math",
+  "text_font": "Times New Roman",
+  "math_font": "Cambria Math",
+  "assembly": [
+    "Python",
+    "lxml"
+  ],
+  "export": [
+    "Microsoft PowerPoint",
+    "Slide.Export EMF",
+    "SaveCopyAs PDF"
+  ]
+}

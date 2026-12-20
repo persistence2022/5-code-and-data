@@ -1,0 +1,12 @@
+{
+  "figure_id": "graphical_abstract",
+  "source_kind": "PowerPoint",
+  "native_file": "graphical_abstract.pptx",
+  "native_sha256": "6255c3e14e3cef893b95d4b05964c55a226a17aa343f0da088e5fc7f1648e6fa",
+  "pdf_file": "graphical_abstract.pdf",
+  "pdf_sha256": "7ecd23000b79adc9e7b624cd19eeac4cb6a4f7d18de2153a2306865f82400d22",
+  "emf_file": "graphical_abstract.emf",
+  "emf_sha256": "fbf1ff191bad6bc67046c766a809423e098456ad75c583ff414d4ed5ddf91e19",
+  "svg_file": "graphical_abstract.svg",
+  "svg_sha256": "6330eeb80698aa41efe0edd1eacd00a14a2d8a71144f47afa49ea237e3a67de7"
+}
