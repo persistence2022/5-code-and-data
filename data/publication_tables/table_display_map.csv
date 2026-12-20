@@ -9,8 +9,12 @@ Table S14,../../results/order_probability/order_probability.csv
 Table 5,../../extensions/input_sensitivity/results/weight_checks.csv
 Table 6 (unit scales),../../extensions/ordinate_bounds/results/radii.csv
 Table 6 (joint perturbations),../../extensions/ordinate_bounds/results/joint_radii.csv
-Table S15,../../extensions/legacy_comparison/results/preload_comparison.csv
+Table S15 (earlier totals),../source_originals/考虑法兰节点非线性效应的多尺度精细化疲劳评估方法（源代码和原始数据）/荷载-热点应力全曲线-预紧力松弛.xlsx
+Table S15 (present totals),Table_S8_height_sensitivity.csv
+Table S15 (relative changes),../../extensions/legacy_comparison/results/preload_comparison.csv
 Table S16,../../extensions/input_sensitivity/results/response_checks.csv
-Table S17,../../extensions/input_sensitivity/results/rainflow_summary.csv
+Table S17,../../extensions/input_sensitivity/results/response_checks.csv
+Section S9.3 (counts and damage sums),../../extensions/input_sensitivity/results/rainflow_summary.csv
+Section S9.3 (half-cycle shares),../../extensions/input_sensitivity/results/weight_checks.csv
 Table S18,../../extensions/input_sensitivity/results/weight_checks.csv
 Table S19,../../extensions/input_sensitivity/results/paired_counts.csv

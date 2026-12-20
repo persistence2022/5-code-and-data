@@ -265,3 +265,9 @@ The [publication table map](data/publication_tables/table_display_map.csv) also 
 ## Joint calibration sensitivity
 
 The [joint calculation](extensions/ordinate_bounds/README.md) defines the 150 rows in [joint_radii.csv](extensions/ordinate_bounds/results/joint_radii.csv). The amplitude is in percent of unit scale and both error bounds are in MPa before stress correction. The normalized gap uses the larger unperturbed damage as denominator.
+
+## Values in Tables S15 and S17
+
+For Table S15, the earlier values are the stored totals in cells B2:C7 of the worksheet 变化曲线. The present values are the damage115_A column in Table_S8_height_sensitivity.csv multiplied by 1,000,000. The two columns of relative changes in preload_comparison.csv use the corresponding nominal values as denominators.
+
+For Table S17, select rows with pair_S12 equal to 11, 26, 21 and 8, in that order, from extensions/input_sensitivity/results/response_checks.csv. Compare change_pct for PWL31_Mean with full_cycles_only. Section S9.3 uses rainflow_summary.csv for the number of residual cycles and the agreement between the two counting routes. Its two nominal half-cycle shares are nominal_halfcycle_share_pct for the Mean rows in weight_checks.csv.
