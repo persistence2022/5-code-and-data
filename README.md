@@ -80,3 +80,9 @@ The [external specimen data](data/external/README_sources.md) are by Manuela Cab
 * [Comparison with the earlier study](extensions/legacy_comparison/README.md) distinguishes the published lifetime ratios from scenarios recomputed here. The historical algorithms and the original finite-element solvers are outside the scope of this archive.
 
 See [stress calibration](extensions/ordinate_bounds/README.md) for the full-record bounds with simultaneous changes in response scales and nodal stresses at both welds.
+
+## Load coordinates, occurrence weights and calibration
+
+* [Station loads](extensions/load_coordinates/README.md) links the six start-up and shutdown records to the moment and shear changes in Section S5.1.
+* [Occurrence weights](extensions/condition_weights/README.md) reports the 62 condition totals and the effect of redistributing power production weight across 27 wind-speed and yaw combinations in Sections 7.7 and S9.4.
+* [Stress calibration](extensions/calibration_study/README.md) gives the constrained error radii in Table 7, perturbations at 800 kN, the equal-correlation example and the signed-response calculations in Sections 2 and 7.

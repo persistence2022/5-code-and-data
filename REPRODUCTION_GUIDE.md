@@ -269,3 +269,16 @@ For Section 7.8 and Table 6 run `python -B extensions/ordinate_bounds/joint_radi
 Run `python -B extensions/ranking_decisions/calculate.py --output results/ranking_new` with the environment in [requirements_probability.txt](requirements_probability.txt). The calculations used Python 3.12.16, NumPy 2.5.5 and SciPy 1.18.1. The [calculation notes](extensions/ranking_decisions/README.md) describe all input and output tables and the optional MATLAB R2024b calculation of the same 910 intervals. Use a fresh directory for each command.
 
 The [classification table](extensions/ranking_decisions/results/classification.csv) uses the entire scale square for each fixed placement. The [probability increments](extensions/ranking_decisions/results/grouping_increment.csv) refer to a different question, in which each scale pair permits its own placement. The [two-cycle example](extensions/ranking_decisions/results/asymmetric_onset.csv) evaluates the leading terms with unequal derivatives.
+
+## Signed loads, weights and constrained stress calibration
+
+Use the Python environment specified in requirements_probability.txt from the directory containing this guide. Run each command with a fresh output path. The load coordinates use the six zero-yaw histories. The redistribution study uses the full cycle set with history labels. The calibration study uses the primary weighted cycle records.
+
+```text
+python -B extensions/load_coordinates/station_load_changes.py --output station_comparison.csv
+python -B extensions/condition_weights/summarise.py --output results/conditions_new
+python -B extensions/condition_weights/vertices.py --output results/vertices_new
+python -B extensions/calibration_study/calibration.py --out results/calibration_new
+```
+
+Compare station_comparison.csv with extensions/load_coordinates/station_load_changes.csv, the next two directories with the results and vertices directories in extensions/condition_weights, and the last with extensions/calibration_study/results. The two forms of weight uncertainty keep different totals fixed. Table 7 constrains the original signed ordinates before the common stress correction. The rank shifts preserve the uniform marginal laws and their Pearson correlation.

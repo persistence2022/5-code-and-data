@@ -279,3 +279,7 @@ The [joint calculation](extensions/ordinate_bounds/README.md) defines the 150 ro
 For Table S15, the earlier values are the stored totals in cells B2:C7 of the worksheet 变化曲线. The present values are the damage115_A column in Table_S8_height_sensitivity.csv multiplied by 1,000,000. The two columns of relative changes in preload_comparison.csv use the corresponding nominal values as denominators.
 
 For Table S17, select rows with pair_S12 equal to 11, 26, 21 and 8, in that order, from extensions/input_sensitivity/results/response_checks.csv. Compare change_pct for PWL31_Mean with full_cycles_only. Section S9.3 uses rainflow_summary.csv for the number of residual cycles and the agreement between the two counting routes. Its two nominal half-cycle shares are nominal_halfcycle_share_pct for the Mean rows in weight_checks.csv.
+
+## Load and calibration diagnostics
+
+The [load-coordinate table](extensions/load_coordinates/README.md) records changes in moment (kN m) and shear (kN) by window length. [Condition weights](extensions/condition_weights/README.md) distinguish relative occurrence counts, normalized mixture shares and directed contrasts as percentages of nominal damage for each allocation. [Calibration tables](extensions/calibration_study/README.md) give signed stresses and error radii before correction (MPa), first-tie amplitudes and loss probabilities (%). An interval for a critical radius brackets a deterministic threshold. It carries no probability level.

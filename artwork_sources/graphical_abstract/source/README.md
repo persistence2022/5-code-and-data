@@ -4,7 +4,7 @@
 
 The [native slide](../graphical_abstract.pptx) contains the projected tower and joint, the boundary diagram, decision counts, signed interval contributions and the dependence comparison. Text and paths remain editable. The slide uses three native Office Math objects. The [input records](scientific_data.json) link the two response curves, the contribution arrays and the threshold counts to the numerical results.
 
-The bottom panel compares independent and maximally adverse couplings for 128 and 2048 response-informed cells and the full record. The markers and values are interval midpoints on a logarithmic probability axis in percent. The input is the half versus nominal TC2-18 comparison with uniform marginal factors between 0.999 and 1.001. [Probability table](../../../results/order_probability/order_probability.csv) gives the numerical brackets.
+The bottom panel compares independent and maximally adverse couplings for 128 and 2048 response-informed cells and the full record. The markers show interval midpoints on a logarithmic probability axis in percent. The labels give rounded midpoints. The more precise full-record estimates in Table 5 use a finer grid on the active interval. The input is the half versus nominal TC2-18 comparison with uniform marginal factors between 0.999 and 1.001. [Probability table](../../../results/order_probability/order_probability.csv) gives the numerical brackets.
 
 ## Reconstruct the geometry
 
