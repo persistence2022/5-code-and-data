@@ -250,7 +250,7 @@ The external experimental source is Cabrera Duran, M., Tizani, W. and Ninic, J. 
 
 Run these checks in a working copy from the package root. Use Python 3.12 with the packages in [requirements_probability.txt](requirements_probability.txt). The individual notes give any extra dependencies and input requirements.
 
-1. Follow [input_sensitivity](extensions/input_sensitivity/README.md) for the stress-domain counts, residual cycles, interpolation, weight assignments, query pairings and convergence at the first tie. The analyses provide Table 5, Tables S16–S19 and Section S9.5.
+1. Follow [input_sensitivity](extensions/input_sensitivity/README.md) for the stress-domain counts, residual cycles, interpolation, weight assignments, query pairings and convergence at the first tie. The analyses provide Table 5, Tables S16–S19 and the full-record calculations in Section S9.5. Table S16 uses the rows labelled `PCHIP` for direct Hermite interpolation and `PWL61` for the straight-line interpolation through 31 original and 30 interpolated ordinates.
 2. Run `python -B extensions/ordinate_bounds/nodal_bounds.py --out results/nodal_new` for Table 6 and the remaining 27 pairs. Compare the two output files with [the retained results](extensions/ordinate_bounds/results/).
 3. Follow [legacy_comparison](extensions/legacy_comparison/README.md) for Table S15 and the checks on the earlier coordinate convention. The comparison with tabulated values can be run from the supplied data. Reading the earlier thesis plots requires the separately obtained thesis.
 
@@ -263,3 +263,9 @@ From the repository root, run `python -B extensions/decision_evidence/summarize.
 ## Stress scales and nodal errors
 
 For Section 7.8 and Table 6 run `python -B extensions/ordinate_bounds/joint_radius.py --out results/joint_new` from the repository root with NumPy. The [calculation notes](extensions/ordinate_bounds/README.md) specify the two searches, rounding and field definitions for all 30 preload pairs at five amplitudes.
+
+## Decisions for fixed placements under separate scales
+
+Run `python -B extensions/ranking_decisions/calculate.py --output results/ranking_new` with the environment in [requirements_probability.txt](requirements_probability.txt). The calculations used Python 3.12.16, NumPy 2.5.5 and SciPy 1.18.1. The [calculation notes](extensions/ranking_decisions/README.md) describe all input and output tables and the optional MATLAB R2024b calculation of the same 910 intervals. Use a fresh directory for each command.
+
+The [classification table](extensions/ranking_decisions/results/classification.csv) uses the entire scale square for each fixed placement. The [probability increments](extensions/ranking_decisions/results/grouping_increment.csv) refer to a different question, in which each scale pair permits its own placement. The [two-cycle example](extensions/ranking_decisions/results/asymmetric_onset.csv) evaluates the leading terms with unequal derivatives.

@@ -1,0 +1,9 @@
+assignment,method,cases,pass_both,pass_and_rank,pairs,pairs_pass_any,pairs_pass_and_rank_any
+average,direct,182,83,68,30,22,21
+average,combined,182,44,39,30,20,19
+text,direct,182,81,62,30,22,21
+text,combined,182,39,33,30,18,17
+workbook,direct,182,83,69,30,22,21
+workbook,combined,182,45,40,30,20,19
+permutation,direct,182,75,55,30,22,21
+permutation,combined,182,35,28,30,16,15

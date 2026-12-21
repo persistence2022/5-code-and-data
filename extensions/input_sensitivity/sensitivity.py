@@ -10,8 +10,12 @@ from study_inputs import WELDS, arguments, damage, inputs, ranges, read, write
 
 def altered_ranges(curve, u, v, model):
     x, y, factor = curve
+    if model == "PCHIP":
+        interpolant = PchipInterpolator(x, y, extrapolate=False)
+        span = (interpolant(u) - interpolant(v)) * factor
+        assert np.all(span >= 0)
+        return span
     if model == "PWL61":
-
         mid = (x[:-1] + x[1:]) / 2
         xx, yy = np.empty(61), np.empty(61)
         xx[::2], xx[1::2] = x, mid
@@ -24,7 +28,6 @@ def altered_ranges(curve, u, v, model):
     elif model == "axis92.5_diagnostic":
         x = x * (92.5 / 168.3)
     elif model == "cubic_LS":
-
         fit = np.polynomial.Polynomial.fit(x, y, 3)
         slope = fit.deriv()
         points = np.r_[x, slope.deriv().roots()]
@@ -59,7 +62,7 @@ def response_checks(root, out, curves, cycles, wts):
                              change_pct=delta, shifted_thresholds_pct=" ".join(map(str, shifted))))
 
     append("PWL31_Mean", base)
-    for model in ("PWL61", "omit_33660", "omit_67320", "axis92.5_diagnostic", "cubic_LS"):
+    for model in ("PWL61", "PCHIP", "omit_33660", "omit_67320", "axis92.5_diagnostic", "cubic_LS"):
         append(model, evaluate(u, v, mass, model))
     append("reflected_axis_diagnostic", evaluate(-v, -u, mass))
     for label in ("Text", "Sheet"):
@@ -68,7 +71,7 @@ def response_checks(root, out, curves, cycles, wts):
     lo, hi, m, case = np.fromfile(root / "height_sensitivity/inputs/cycles117.bin",
                                   dtype="<f8").reshape(-1, 4).T
     append("11.7m", evaluate(lo, hi, m * wts["Mean"][case.astype(int) - 1]))
-    assert len(rows) == 330
+    assert len(rows) == 360
     write(out / "response_checks.csv", rows)
     return base
 
@@ -157,8 +160,6 @@ def check_ordinates(out, curves, cycles, wts, base):
                 z[k] += delta
                 r = ranges((x, z, factor), u, v)
                 return 100 * (np.sum(mass * damage(r)) / base[h, 1] - 1)
-
-
 
             baseline = contrast(0.)
             shift, residual = "", ""

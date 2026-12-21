@@ -1,0 +1,13 @@
+epsilon,population,cases,classification,count,pairs_any,direct_band,combined_band
+0.0005,all,182,strict,32,9,1,0
+0.0005,all,182,universal_tie,60,19,60,43
+0.0005,all,182,mixed,90,29,22,1
+0.0005,unit_resolved,126,strict,32,9,1,0
+0.0005,unit_resolved,126,universal_tie,49,18,49,38
+0.0005,unit_resolved,126,mixed,45,17,18,1
+0.001,all,182,strict,0,0,0,0
+0.001,all,182,universal_tie,124,30,83,44
+0.001,all,182,mixed,58,28,0,0
+0.001,unit_resolved,126,strict,0,0,0,0
+0.001,unit_resolved,126,universal_tie,104,29,68,39
+0.001,unit_resolved,126,mixed,22,12,0,0

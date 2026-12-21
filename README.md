@@ -72,6 +72,7 @@ The [external specimen data](data/external/README_sources.md) are by Manuela Cab
 
 ## Sensitivity and reference calculations
 
+* [Archive decisions and calibration](extensions/ranking_decisions/README.md) classifies 182 archive comparisons at two scale half-widths. It also reproduces the two-threshold criterion, the fixed placements at TC2-18, the grouping estimate, the effect of interpolation and the two-cycle example with unequal damage derivatives.
 * [Threshold decisions and stress transfer](extensions/decision_evidence/README.md) separates zero and nonzero thresholds, relates hub forces to signed stress increments and reports row-specific probability bounds.
 
 * [Independent counting and sensitivity calculations](extensions/input_sensitivity/README.md) reproduce the comparisons of input choices, conditional probabilities, paired outcomes and local asymptotic behaviour in Section S9.

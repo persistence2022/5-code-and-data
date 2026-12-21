@@ -18,3 +18,15 @@ Section S9.3 (counts and damage sums),../../extensions/input_sensitivity/results
 Section S9.3 (half-cycle shares),../../extensions/input_sensitivity/results/weight_checks.csv
 Table S18,../../extensions/input_sensitivity/results/weight_checks.csv
 Table S19,../../extensions/input_sensitivity/results/paired_counts.csv
+Section 3.5 and Section 7.6 (grouping estimate),../../extensions/ranking_decisions/results/grouping_increment.csv
+Section 3.6 and Section 7.5 (two scale corners),../../extensions/ranking_decisions/results/corner_extrema.csv
+Section 7.5 (archive decisions),../../extensions/ranking_decisions/results/classification.csv
+Section 7.5 (classification counts),../../extensions/ranking_decisions/results/class_counts.csv
+Section 7.5 (paired thresholds),../../extensions/ranking_decisions/results/paired_thresholds.csv
+Section 7.5 (full record),../../extensions/ranking_decisions/results/record_counts.csv
+Section 7.9 and Section S8.4 (adverse corner),../../extensions/ranking_decisions/results/corner_bounds.csv
+Section 7.9 and Section S8.4 (fixed placements),../../extensions/ranking_decisions/results/fixed_contrasts.csv
+Section S9.2 (interpolation),../../extensions/ranking_decisions/results/interpolation.csv
+Section S9.2 (global cubic residuals),../../extensions/ranking_decisions/results/cubic_residuals.csv
+Section S9.2 (local increments),../../extensions/ranking_decisions/results/increment_contrasts.csv
+Section S9.5 (asymmetric onset),../../extensions/ranking_decisions/results/asymmetric_onset.csv
